@@ -31,7 +31,7 @@ Document your testing by selecting **View ->  Show Terminal** in BlueJ and then 
 | BB1DSC1 | BSc Data Science |
 | BB1BMI1 | BSc Business Management |
 
-*To be replaced by students own screen shot*   
+https://github.com/CoryLMartin/BlueJ-Apps/blob/master/app211-enrollments/Images/App21-010ObjectBench.PNG
 
 ![Enrolments Tests Stage 1](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage1.jpg)    
 
