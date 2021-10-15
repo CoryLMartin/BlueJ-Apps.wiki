@@ -35,7 +35,6 @@ https://github.com/CoryLMartin/BlueJ-Apps/blob/master/app211-enrollments/Images/
 
 ![Enrolments Tests Stage 1](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage1.jpg)    
 
-*To be replaced by a link to the students own text file*  
 
 [Tests Stage 1](https://github.com/CoryLMartin/BlueJ-Apps/tree/master/app211-enrollments/tests)
 
@@ -64,10 +63,10 @@ https://github.com/CoryLMartin/BlueJ-Apps/blob/master/app211-enrollments/Images/
 
 ![Enrolments Tests Stage 1](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage2.jpg)    
 
-*To be replaced by links to the students own text files*        
+     
 
 [Tests Stage 1] https://github.com/CoryLMartin/BlueJ-Apps/blob/master/app211-enrollments/tests/Tests01.txt
-[Tests Stage 2] https://github.com/CoryLMartin/BlueJ-Apps/blob/master/app211-enrollments/tests/Tests02.txt
+[Tests Stage 2] https://github.com/CoryLMartin/BlueJ-Apps/blob/master/app211-enrollments/tests/Testing%20Requirements%20Stage%202%20Tests
 
 ## BlueJ UML Design
 ![App211 Class Diagram](https://github.com/BNU-CO452-Derek/BlueJ-Apps21/blob/main/app211-enrollments/stage3.jpg)
