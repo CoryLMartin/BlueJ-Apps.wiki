@@ -52,13 +52,8 @@ Test your app by:-
 ![Product Tests](https://github.com/CoryLMartin/BlueJ-Apps/blob/master/app213-products/images/Testing%20product%20stage%20one.PNG)
 
 *this image should be replaced by a screen shot taken by the student*
-### Stage 2: Testing Stock List
-Test stage 2 of your app by:-
-1. Creating a Stock List
-2. Add 2 new Products
-3. Print list of 2 products
 
-### Stage 3: Testing StockDemo
+### Stage 2: Testing StockDemo
 Test stage 3 of your app by:-
 1. Create a StockList
 2. Create a StockDemo with a StockList
@@ -74,7 +69,7 @@ Test stage 3 of your app by:-
 
 [A Link to the Terminal Window Printout of Tests Stage 1]()     
 [A Link to the Terminal Window Printout of Tests Stage 2]()     
-[A Link to the Terminal Window Printout of Tests Stage 3]()    
+
 
 ## Evaluation
 A list of 5 possible limitations of its functionality or improvements that could be made to this application to make it more useful
