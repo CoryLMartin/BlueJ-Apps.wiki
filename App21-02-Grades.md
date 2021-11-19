@@ -92,7 +92,7 @@ A list of 5 possible limitations of its functionality or improvements that could
 <em>To be Added by the student</em>
 
 1. Limitation - can not apply more than four courses, if five or more courses are applied then the program will fail.
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+2. There is no user interface
+3. a feature that could be implemented is the average mark of the class
+4. could also include how many marks the student needs to reach the next marking bracket
+5. the code could prove to be more efficient.
