@@ -49,7 +49,7 @@ Test your app by:-
 11. Print the details of the stock list
 
 *to be replaced by the student*
-![Product Tests](https://github.com/CoryLMartin/BlueJ-Apps/blob/master/app213-products/images/Stocklist%20object%20bench.PNG)
+![Product Tests](https://github.com/CoryLMartin/BlueJ-Apps/blob/master/app213-products/images/Testing%20product%20stage%20one.PNG)
 
 *this image should be replaced by a screen shot taken by the student*
 ### Stage 2: Testing Stock List
